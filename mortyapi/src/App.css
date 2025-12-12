@@ -1,0 +1,151 @@
+/* Root Scene Setup */
+/* Scene Setup */
+.ui-scene {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  background: linear-gradient(to bottom, #1a1a1d, #121212);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.animated-bg {
+  position: absolute;
+  width: 120%;
+  height: 120%;
+  top: -10%;
+  left: -10%;
+  background: radial-gradient(circle, rgba(70, 70, 120, 0.3), transparent);
+  z-index: -1;
+}
+
+/* Character Container */
+.animated-character {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Head / Display Area */
+.head-display {
+  width: 140px;
+  height: 100px;
+  border-radius: 60px;
+  background: linear-gradient(to bottom, #ff9ae6, #d86fc9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+  font-size: 2rem;
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+.display-text {
+  font-weight: bold;
+}
+
+/* Arms */
+.arms-ui {
+  display: flex;
+  gap: 80px;
+  margin-bottom: 20px;
+}
+
+.hand-button {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: linear-gradient(to bottom, #ffb347, #ffcc70);
+  border: none;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #222;
+  cursor: pointer;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+  transition: box-shadow 0.3s ease;
+}
+
+.hand-button:hover {
+  box-shadow: 0 0 15px rgba(255, 200, 100, 0.6);
+}
+
+/* Chest (Input + Button) */
+.chest-input {
+  width: 220px;
+  padding: 20px;
+  border-radius: 20px;
+  background: linear-gradient(to bottom, #7fffd4, #40e0d0);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.number-input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  font-size: 1rem;
+  text-align: center;
+  outline: none;
+}
+
+.chest-btn{
+  display: flex;
+  column-gap: 10px;
+}
+
+
+.plus-one-animation {
+  position: absolute;
+  top: 40px; /* adjust as per the pink head position */
+  z-index: -1; /* behind the pink head */
+  font-size: 2rem;
+  font-weight: bold;
+  color: orange;
+  pointer-events: none;
+  text-shadow: 0 0 10px rgba(255, 165, 0, 0.7);
+}
+
+.float-anim {
+  position: absolute;
+  top: 40px;
+  z-index: -1;
+  font-size: 2rem;
+  font-weight: bold;
+  pointer-events: none;
+  user-select: none;
+  animation-fill-mode: forwards;
+  text-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+.float-anim.plus {
+  color: orange;
+}
+
+.float-anim.minus {
+  color: #ff4d4d;
+}
+
+.sub-btn {
+  padding: 10px 20px;
+  border-radius: 10px;
+  background-color: #008cff;
+  color: white;
+  font-weight: bold;
+  font-size: 1rem;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+.sub-btn:hover {
+  background-color: #0072d9;
+}
+
